@@ -1,0 +1,17 @@
+
+# segredos e dados (nunca versionar)
+.env
+.env.*
+!.env.example
+!.env.deploy.example
+api/config.php
+config.json
+data/pedidos.json
+data/remetente.json
+client_secret.json
+token.json
+input/
+output/
+node_modules/
+__pycache__/
+.claude/

@@ -1,0 +1,7 @@
+faster-whisper>=1.0
+flask>=3.0
+imageio-ffmpeg>=0.5
+opencv-python-headless>=4.8,<5
+numpy
+google-api-python-client
+google-auth-oauthlib
